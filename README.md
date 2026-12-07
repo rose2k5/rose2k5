@@ -3,11 +3,13 @@
 Software Engineering Trainee with a growing foundation in Python, backend development and AI. Applying my knowledge through practical projects, continuous learning and hands-on experimentation to build useful software solutions.
 
 ### Technical Focus
-- Python and backend development
-- FastAPI and Django
-- APIs and database management
-- AI automation and workflow development
-- AI engineering and LLM applications
+- Python programming
+- Backend development with FastAPI
+- Web fundamentals (HTML and CSS)
+- Database fundamentals with SQLite
+- Version control with Git and GitHub
+- AI automation and workflow development using n8n
+- Exploring AI tools and their practical applications
 
 ### Project
 
