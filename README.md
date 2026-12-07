@@ -1,23 +1,24 @@
-# Hi, I'm Rose Ameh 
-I'm a learner and aspiring Software Engineer and AI Engineer, interested in building practical software solutions and using technology to solve everyday problems.
-I'm currently developing my skills through hands-on learning, continuous practice, and building real-world projects.
+# Rose Ameh | Software Engineering & AI
 
-### Current focus
+Software Engineering Trainee focused on Python, backend development and AI technologies. Building practical software solutions through hands-on learning, experimentation and project development.
+
+### Technical Focus
 - Python and backend development
 - FastAPI and Django
 - APIs and database management
 - AI automation and workflow development
 - AI engineering and LLM applications
 
-### What I'm building
-I enjoy turning ideas into practical projects that solve real-world problems.
+### Project
 
-**Featured project**
+**[School Enquiry Assistant](https://github.com/rose2k5/school-enquiry-assistant)**
 
-- [School Enquiry Assistant](https://github.com/rose2k5/school-enquiry-assistant) – A FastAPI application that answers common school questions and saves unanswered enquiries for staff follow-up.
+A FastAPI application that answers common school questions and records unanswered enquiries for staff follow-up.
 
-### My goal
-To become a skilled Software Engineer with the ability to design and build intelligent, AI-powered solutions.
-### Connect with me
+### Professional Goal
+
+Developing the skills to design, build and maintain practical software solutions, with a growing focus on AI-powered applications.
+
+### Connect
 - [LinkedIn](https://www.linkedin.com/in/rose-ameh/)
 - [GitHub](https://github.com/rose2k5)
