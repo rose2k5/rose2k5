@@ -1,6 +1,6 @@
-# Rose Ameh | Software Engineering & AI
+# Hi, I'm Rose Ameh
 
-Software Engineering Trainee focused on Python, backend development and AI technologies. Building practical software solutions through hands-on learning, experimentation and project development.
+Software Engineering Trainee with a growing foundation in Python, backend development and AI. Applying my knowledge through practical projects, continuous learning and hands-on experimentation to build useful software solutions.
 
 ### Technical Focus
 - Python and backend development
