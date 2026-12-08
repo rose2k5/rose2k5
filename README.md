@@ -1,25 +1,23 @@
 # Hi, I'm Rose Ameh
 
-Software Engineering Trainee with a growing foundation in Python, backend development and AI. Applying my knowledge through practical projects, continuous learning and hands-on experimentation to build useful software solutions.
+Software Engineering Trainee with a growing foundation in Python and backend development. Applying my knowledge through practical projects, continuous learning and hands-on experimentation to build useful software solutions.
 
 ### Technical Focus
 - Python programming
-- Backend development with FastAPI
+- Backend development
 - Web fundamentals (HTML and CSS)
 - Database fundamentals with SQLite
 - Version control with Git and GitHub
-- AI automation and workflow development using n8n
-- Exploring AI tools and their practical applications
 
 ### Project
 
 **[School Enquiry Assistant](https://github.com/rose2k5/school-enquiry-assistant)**
 
-A FastAPI application that answers common school questions and records unanswered enquiries for staff follow-up.
+A web application that answers common school questions and records unanswered enquiries for staff follow-up.
 
 ### Professional Goal
 
-Developing the skills to design, build and maintain practical software solutions, with a growing focus on AI-powered applications.
+Developing the skills to design, build and maintain reliable backend systems, with the long-term goal of growing into AI Engineering.
 
 ### Connect
 - [LinkedIn](https://www.linkedin.com/in/rose-ameh/)
